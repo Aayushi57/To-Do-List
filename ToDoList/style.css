@@ -1,0 +1,40 @@
+.head{
+        border: 2px dotted #9b7ea0;
+        color: #9b7ea0;
+        height: 20px;
+        border-radius: 10px;
+        margin-left: 5px;
+    }
+    .head2{
+        color:#6b546f;
+    }
+
+body{
+    background-color: lavender;
+    justify-items: center;
+}
+.heading{
+    color: #9b7ea0;
+}
+.container{
+    border: 2px solid#9b7ea0;
+    border-radius:10px;
+    height: auto;
+    width:600px;
+    justify-items: center;
+}
+#inputText{
+    border-radius: 10px;
+    height: 20px;
+    border: 2px dotted #9b7ea0;;
+}
+#btn{
+    border-radius: 10px;
+    height: 25px;
+    border: 2px dotted #9b7ea0;
+    color: #9b7ea0;;
+}
+
+
+
+
